@@ -1,0 +1,5 @@
+int main() {
+    int oct = 0123;    // 八进制
+    int hex = 0x1F;    // 十六进制
+    return 0;
+}

@@ -1,0 +1,9 @@
+// test5.sy - º¯Êıµ÷ÓÃ²âÊÔ
+int add(int a, int b) {
+    return a + b;
+}
+
+int main() {
+    int result = add(3, 4);
+    return result;
+}

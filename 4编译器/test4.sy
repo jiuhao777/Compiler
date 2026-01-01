@@ -1,0 +1,6 @@
+// test4.sy - ¸´ÔÓ±í´ïÊ½²âÊÔ
+int main() {
+    int a = 1, b = 2, c = 3;
+    int result = (a + b) * c - 5;
+    return result;
+}

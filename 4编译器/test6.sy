@@ -1,0 +1,17 @@
+int main() {
+    int x = 10;
+    
+    // ¼òµ¥ifÓï¾ä
+    if (x > 5) {
+        x = x - 1;
+    }
+    
+    // if-elseÓï¾ä
+    if (x == 0) {
+        x = 1;
+    } else {
+        x = 2;
+    }
+    
+    return x;
+}

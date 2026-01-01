@@ -1,0 +1,11 @@
+# 在项目根目录打开命令提示符
+cd C:\Users\DELL\source\repos\4编译器
+
+# 测试命令
+x64\Debug\4编译器.exe 4编译器\test1.sy --ast
+x64\Debug\4编译器.exe 4编译器\test2.sy --tokens
+x64\Debug\4编译器.exe 4编译器\test3.sy --tokens
+x64\Debug\4编译器.exe 4编译器\test4.sy --ast
+x64\Debug\4编译器.exe 4编译器\test5.sy --ast
+x64\Debug\4编译器.exe 4编译器\test6.sy --ast
+x64\Debug\4编译器.exe 4编译器\test7.sy --ast

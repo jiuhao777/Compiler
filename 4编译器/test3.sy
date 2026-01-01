@@ -1,0 +1,5 @@
+int main() {
+    int i = 09;        // 错误的八进制
+    int j = 0x3G;      // 错误的十六进制
+    return 0;
+}
